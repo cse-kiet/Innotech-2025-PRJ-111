@@ -32,9 +32,9 @@ Upload multiple photos for better transparency.
 
 | Category | Technology |
 |---------|------------|
-| Frontend | HTML, CSS / Tailwind, JavaScript |
-| Backend | Node.js / Express.js *(future upgrade)* |
-| Database | MongoDB / Firebase *(future upgrade)* |
+| Frontend | HTML, CSS / Tailwind, JavaScript , React |
+| Backend | Express.js *(future upgrade)* |
+| Database | Firebase *(future upgrade)* |
 | Version Control | Git & GitHub |
 
 *(This is editable — put what you actually used.)*
